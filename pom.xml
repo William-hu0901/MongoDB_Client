@@ -5,8 +5,9 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.daodao</groupId>
-    <artifactId>MongoDB_Client</artifactId>
+    <artifactId>mongodb-client</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <name>MongoDB Client</name>
 
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
