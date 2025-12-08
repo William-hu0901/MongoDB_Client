@@ -5,15 +5,16 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.daodao</groupId>
-    <artifactId>MongoDB_Client</artifactId>
+    <artifactId>mongodb-client</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <name>MongoDB Client</name>
 
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <lombok.version>1.18.30</lombok.version>
-        <slf4j.version>1.7.32</slf4j.version>
+        <slf4j.version>2.0.9</slf4j.version>
         <logback.version>1.4.14</logback.version>
         <mongodb.version>4.11.1</mongodb.version>
         <junit-jupiter.version>5.10.0</junit-jupiter.version>
@@ -40,6 +41,11 @@
         <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>
+            <version>${logback.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>ch.qos.logback</groupId>
+            <artifactId>logback-core</artifactId>
             <version>${logback.version}</version>
         </dependency>
 
@@ -82,16 +88,9 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
-                <version>3.1.2</version>
+                <version>3.2.2</version>
             </plugin>
-            <plugin>
-                <groupId>org.codehaus.mojo</groupId>
-                <artifactId>exec-maven-plugin</artifactId>
-                <version>3.1.0</version>
-                <configuration>
-                    <mainClass>org.daodao.jdbc.JdbcClientMain</mainClass>
-                </configuration>
-            </plugin>
+
         </plugins>
     </build>
 </project>
