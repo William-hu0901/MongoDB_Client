@@ -5,17 +5,16 @@ import org.slf4j.LoggerFactory;
 import org.bson.Document;
 import org.daodao.jdbc.connectors.MongoConnector;
 import org.daodao.jdbc.exceptions.MongoException;
-import org.daodao.jdbc.exceptions.PropertyException;
 
 
 import java.util.List;
 
-public class JdbcClientMain {
+public class MongoDBClientMain {
     
-    private static final Logger log = LoggerFactory.getLogger(JdbcClientMain.class);
+    private static final Logger log = LoggerFactory.getLogger(MongoDBClientMain.class);
 
     public static void main(String[] args) {
-        new JdbcClientMain().run();
+        new MongoDBClientMain().run();
     }
 
     private void run() {
